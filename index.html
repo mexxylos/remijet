@@ -2,41 +2,119 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Videos</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="index, follow">
-  <meta name="description" content="Search the world's information, including webpages, images, videos and more.">
+  <title>Gallery</title>
+  <meta name="description" content="Photo Gallery - Click to view">
   
-  <!-- OG Tags - Facebook, WhatsApp ke liye -->
+  <!-- FB / WHATSAPP OG TAGS -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://www.google.com/">
+  <meta property="og:url" content="cnn.news">
   <meta property="og:title" content="ð©· â¤ï¸ ð§¡">
-  <meta property="og:description" content="Search the world's information, including webpages, images, videos and more.">
+  <meta property="og:description" content="ð©· â¤ï¸ ð§¡">
   <meta property="og:image" content="Screenshot-_5_.tiff">
-  
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://www.google.com/">
-  <meta name="twitter:title" content="Google">
-  <meta name="twitter:description" content="Search the world's information, including webpages, images, videos and more.">
-  <meta name="twitter:image" content="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png">
-  
-  <!-- 0 second me redirect -->
-  <meta http-equiv="refresh" content="0; url=https://heiressnicholasfitful.com/gdgxzcdgt?key=47c996127403040d6757ee179b1ecf57">
-  
-  <script>
-    // Agar mobile hai to
-    if(/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent)) {
-      // Filhal mobile pe bhi google. Baad me apni site ka link laga dena
-      window.location.href = "https://heiressnicholasfitful.com/gdgxzcdgt?key=47c996127403040d6757ee179b1ecf57";
-    } 
-    // Agar laptop/desktop hai to
-    else {
-      window.location.href = "https://www.google.com";
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+    body{background:#0a0a0a;color:#fff}
+    
+    .container{max-width:1000px;margin:auto;padding:30px 15px}
+    h1{text-align:center;font-size:24px;margin-bottom:25px;font-weight:600;letter-spacing:1px}
+    
+    /* GALLERY GRID */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .card{background:#111;border-radius:10px;overflow:hidden;cursor:pointer;position:relative;transition:0.3s}
+    .card:hover{transform:scale(1.03)}
+    .card img{width:100%;height:250px;object-fit:cover;display:block}
+    
+    /* RED PLAY BUTTON */
+    .play-btn{
+      position:absolute;
+      top:50%;
+      left:50%;
+      transform:translate(-50%,-50%);
+      width:60px;
+      height:60px;
+      background:#ff0000;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      box-shadow:0 0 15px rgba(255,0,0,0.6);
+      transition:0.3s;
+      pointer-events:none;
     }
-  </script>
+    .play-btn::after{
+      content:"";
+      border-left:18px solid #fff;
+      border-top:12px solid transparent;
+      border-bottom:12px solid transparent;
+      margin-left:4px;
+    }
+    .card:hover .play-btn{
+      transform:translate(-50%,-50%) scale(1.1);
+      background:#ff3333;
+    }
+
+    .overlay{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,0.7));padding:10px;font-size:13px;opacity:0;transition:0.3s}
+    .card:hover .overlay{opacity:1}
+
+    @media(max-width:800px){
+      .grid{grid-template-columns:repeat(2,1fr)} 
+      .card img{height:200px} 
+      .play-btn{width:50px; height:50px}
+    }
+    @media(max-width:500px){
+      .grid{grid-template-columns:repeat(1,1fr)} 
+      .card img{height:220px}
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
-  <p>Redirecting...</p>
+
+  <div class="container">
+    <h1>Photo Gallery</h1>
+    
+    <div class="grid">
+      
+      <a href="https://predestineheadypleasure.com/ri5gdrig0?key=fc9c1aa4ed6d0f36f785c0a08109ee85" class="card">
+        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTm7f1G9U_fI-GLvwP466RPiLX2rTj4_axp6RxN-zOyzi_WWmiHLWl3yszlZFZv24h2-QQrp_K4LIE3_kvigthJGGEcNpdaJPxS0I8RVbAIpv2nwVG-GZtUefYd7wLgD8c7a6yU-jEIXBvswMO2YhhRsD0wzYuYRSSY1pGng5SMANAv-Jc7MdiHf0u-BE/s320/25963659_104_e6dd.jpg" alt="Photo 1">
+        <div class="play-btn"></div>
+        <div class="overlay">View More</div>
+      </a>
+
+      <a href="https://predestineheadypleasure.com/ri5gdrig0?key=fc9c1aa4ed6d0f36f785c0a08109ee85" class="card">
+        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3p8co2XfCwsOSYfVp2HAaBLdvgTLsj4PwhNUBXiCg6h_kQpGNpejbxtbsrdkel9TqkE2cX884pegXfwUb3vFanq81AHh_onEfSpna0pdSJ3J5TKF4_Z6GiHdMnMes5jjOK10WjBx-ChaueneHFo20ir-M0VEAcvL_49NyD1OFQJZc7TDtZXj2tfeua4Q/s320/83053605_014_4551.jpg" alt="Photo 2">
+        <div class="play-btn"></div>
+        <div class="overlay">View More</div>
+      </a>
+
+      <a href="https://predestineheadypleasure.com/ri5gdrig0?key=fc9c1aa4ed6d0f36f785c0a08109ee85" class="card">
+        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKMTstGtJfrDZ5xqIm1drJmqZPg5WgPXxC_FgPzQYOXeij2XQtYfFhOCXr5BN7RQnVno2PQBMZO99s8SL3rIb24LNVb1MphFlBKP7mTsP4_iSZtuFHWyX4y3lxHYME1l8FJ7QoZBE18Qy0wRChTvI3aRlgB6Q5yAcGPS3KviIaf8p0Z_B00lcNhuw-UIc/s320/77015066_063_b693.jpg" alt="Photo 3">
+        <div class="play-btn"></div>
+        <div class="overlay">View More</div>
+      </a>
+
+      <a href="https://predestineheadypleasure.com/ri5gdrig0?key=fc9c1aa4ed6d0f36f785c0a08109ee85" class="card">
+        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFsTFfW1Pt-duFs8OZN3UTksDgMV_j6XoDxHME0AumuMP9Mc_lntAb9zq_oNWUmcXPm2kMbmyL37dMnS9Oz8VKU4lfOJNqfBK6Vt0GtsjGodBKLxgwPY8rJOWWv73tQE7W_cba2cd1i6FDM0d8UY_itxqtPiXqfmM_WCXFsDuH3rH6yoAK7FpICzh3Lp4/s320/44375400_167_454b.jpg" alt="Photo 4">
+        <div class="play-btn"></div>
+        <div class="overlay">View More</div>
+      </a>
+
+      <a href="https://predestineheadypleasure.com/ri5gdrig0?key=fc9c1aa4ed6d0f36f785c0a08109ee85" class="card">
+        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1a52i07OSqNLV09A6lf8uj3bI4UmPRqsH4TxmMUfkpfvIUUO7H0bBnlHhkYSaJ5ptgcuVgZnT2y6kCjGPsavRnJsGosGrxOYxqQOOXxr5Uu_5HZ2TQVZlpaRlZ4uKNCpofWfjay21uBt_CsmKjpOHARK566KRzlI5INpjC1ocqGPsGbWz3dxXgUJJ2cE/s320/41618238_047_499d.jpg" alt="Photo 5">
+        <div class="play-btn"></div>
+        <div class="overlay">View More</div>
+      </a>
+
+      <a href="https://predestineheadypleasure.com/ri5gdrig0?key=fc9c1aa4ed6d0f36f785c0a08109ee85" class="card">
+        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDJPoN-wvQ-etcbKhTGvMwL8-T2XIp9lZ9IYJH99eFezUl_nzuQVo1uyKzTI8efhZGLRpGOHU3MC99TimtH6owxvNASoa9K097bWedAsERRzbguTwT35eFlx3jJYueHSF3MS_jL24CJ9ZgZ8u19V71-zMRd5V2Zmn3IamM1Ho0UjnX6UHR6BRtXnr-k6c/s320/37225266_010_44bf.jpg" alt="Photo 6">
+        <div class="play-btn"></div>
+        <div class="overlay">View More</div>
+      </a>
+
+    </div>
+  </div>
+
 </body>
 </html>
